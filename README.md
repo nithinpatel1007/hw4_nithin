@@ -45,7 +45,7 @@ Warning: Possible pronoun ambiguity detected!
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### 1. Create and activate virtual environment
 ```bash
@@ -56,14 +56,14 @@ bash
 Copy code
 pip install spacy
 python -m spacy download en_core_web_sm
-▶️ Run the Scripts
+ Run the Scripts
 For Question 1:
 
 python problem1.py
 For Question 2:
 
 python problem2.py
-✅ Expected Folder Structure
+ Expected Folder Structure
 cpp
 Copy code
 hw4_nithin/
@@ -72,7 +72,7 @@ hw4_nithin/
 ├── problem2.py
 ├── README.md
 └── spacyenv/   (virtual environment folder)
-📝 Notes
+Notes
 Make sure to activate the virtual environment before running the scripts.
 
 Tested on Python 3.11 with spaCy v3.7+.
